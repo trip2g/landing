@@ -1,6 +1,6 @@
 ---
 free: true
-layout: trip2g_small/main
+layout: trip2g/main
 title: Монетизируйте свои знания, не выходя из Obsidian
 ---
 
